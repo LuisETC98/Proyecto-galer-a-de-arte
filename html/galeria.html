@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/galeria.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&display=swap" rel="stylesheet">
+</head>
+<body>
+ <!-- Modales-->
+  <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" class="modal-content">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Descripción</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Creada en 1656 por Diego Velázquez, es una de las obras maestras del barroco español. Pintada al óleo, combina retrato, escena de corte y autorreferencia artística. 
+            Representa a la infanta Margarita rodeada de sus damas, un enano, un perro, y al propio Velázquez pintando. 
+            Destaca por su uso innovador de la perspectiva, el realismo lumínico y la composición en profundidad. 
+            El espejo del fondo refleja a los reyes, añadiendo un juego de miradas y niveles de realidad.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary ocultar" data-imagen="imagen1">Eliminar imagen</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Descripción</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            Esta obra clave del barroco neerlandés fue creada por Rembrandt Harmenszoon van Rijnen en 1642.
+            Pintada al óleo, representa a una milicia cívica de Ámsterdam en movimiento, liderada por el capitán Frans Banning Cocq. 
+            Su nombre es erróneo, ya que la escena ocurre de día, pero se oscureció con el tiempo. 
+            La pintura destaca por su uso dramático de la luz y la sombra (claroscuro), la acción dinámica y la profundidad compositiva. 
+            Rembrandt rompió con el retrato grupal estático al dotar a la escena de narrativa y energía.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary ocultar" data-imagen="imagen2">Eliminar imagen</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Descripción</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            Esta obra de Eugène Delacroix, pintada en 1830, es un emblema del romanticismo francés. 
+            Representa la Revolución de Julio, con una figura femenina alegórica —la Libertad— liderando al pueblo sobre las barricadas. 
+            Con bandera en mano y el pecho descubierto, simboliza la lucha y el ideal republicano. 
+            La obra destaca por su dramatismo, colores intensos y composición piramidal. 
+            Mezcla personajes reales y simbólicos, expresando el fervor y el caos de la revuelta.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary ocultar" data-imagen="imagen3">Eliminar imagen</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Descripción</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            Esta obra pintada por Salvador Dalí en 1931 es considerada una de las más icónicas del surrealismo. 
+            Muestra relojes blandos derritiéndose en un paisaje desértico, desafiando la noción tradicional del tiempo. 
+            La pintura evoca un mundo onírico, influenciado por el psicoanálisis y el subconsciente. Su estilo preciso y detallado contrasta con la lógica distorsionada de la escena. 
+            El fondo recuerda los paisajes de Cataluña, tierra natal del artista.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary ocultar" data-imagen="imagen4">Eliminar imagen</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="exampleModal5" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Descripción</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            Esta obra, pintada en 1932, es emblemática de la etapa cubista tardía del pintor Pablo Picasso. 
+            Representa a Marie-Thérèse Walter, su musa, observándose en un espejo. 
+            La figura se descompone en formas geométricas y colores vibrantes, contrastando la imagen real y su reflejo. 
+            El cuadro explora la dualidad entre identidad y percepción, belleza y paso del tiempo. 
+            Su estilo mezcla el cubismo con elementos del simbolismo y el arte decorativo.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary ocultar" data-imagen="imagen5">Eliminar imagen</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ <header>
+      <nav class="navbar navbar-expand-lg bg-danger sticky-top" class="menu">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">
+                <span class="titulos h3 mb-0"><h3 class="titulos">Menú</h3></span>
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                  <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="galeria.html">Galería de obras</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+        <h1>GALERÍA DE OBRAS DISPONIBLES</h1>
+        <div id="rembrandt" class="d-flex justify-content-center"><img src= "/img/rembrandt.png" alt="Rembrandt"></div>
+        <div><h3 class="d-flex justify-content-center" style="color:maroon; font-family: 'IM Fell English', serif;">Haz click en pinturas para más información</h3></div>
+  </header>
+  <main class="container my-4">
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3" id="imagen1">
+        <img src="/img/meninas.jpg" alt="Las meninas" class="img-fluid">
+        <p>"Las meninas"</p>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3" id="imagen2">
+        <img src="/img/nocturna.jpg" alt="La ronda nocturna" class="img-fluid">
+        <p>"La ronda nocturna"</p>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3" id="imagen3">
+        <img src="/img/libertad.jpg" alt="La libertad guiando al pueblo" class="img-fluid">
+        <p>"La libertad guiando al pueblo"</p>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3" id="imagen4">
+        <img src="/img/memoria.jpg" alt="La persistencia de la memoria" class="img-fluid">
+        <p>"La persistencia de la memoria"</p>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3" id="imagen5">
+        <img src="/img/mujeres.png" alt="La persistencia de la memoria" class="img-fluid">
+        <p>"Chica frente a un espejo"</p>
+      </div>
+    </div>
+  </main>
+  <br/>
+    <div class="d-block mx-auto text-center" style="margin-bottom: 2em;" id="mostrar">
+        <button type="button" class="btn btn-secondary">Mostrar imágenes</button>
+    </div>
+    <footer>
+        <p>Acerca de nosotros</p>
+        <p>Términos y condiciones</p>
+        <p>Política de privacidad</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/galeria.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/contacto.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Modal-->
+  <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" class="modal-content">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">¿Confirmas datos ingresados?</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Nombre completo:<span id="nombreModal"></span></p>
+          <p>Domicilio:<span id="domicilioModal"></span></p>
+          <p>Teléfono:<span id="telefonoModal"></span></p>
+          <p>Correo electrónico:<span id="correoModal"></span></p>
+          <p>Tipo de solicitud:<span id="solicitudModal"></span></p>
+          <p>Comentarios:<span id="comentariosModal"></span></p>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary" id="confirmar">Sí</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">No</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Toast de éxito -->
+<div class="toast align-items-center text-bg-success border-0 position-fixed bottom-0 end-0 m-3" id="toastExito" role="alert" aria-live="assertive" aria-atomic="true">
+  <div class="d-flex">
+    <div class="toast-body">
+      ¡Formulario enviado correctamente!
+    </div>
+    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+</div>
+
+<!-- Toast de error -->
+<div class="toast align-items-center text-bg-danger border-0 position-fixed bottom-0 end-0 m-3" id="toastError" role="alert" aria-live="assertive" aria-atomic="true">
+  <div class="d-flex">
+    <div class="toast-body">
+      Faltan datos obligatorios. Por favor, complétalos.
+    </div>
+    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+</div>
+    
+  <header>
+        <nav class="navbar navbar-expand-lg bg-danger sticky-top" class="menu">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">
+                <span class="titulos h3 mb-0"><h3 class="titulos">Menú</h3></span>
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                  <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="galeria.html">Galería de obras</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+          <h1>CONTACTO</h1>
+          <div id="rembrandt" class="d-flex justify-content-center"><img src= "rembrandt.png" alt="Rembrandt"></div>
+      </header>
+      <main>
+      <div class="container mt-5">
+      <form action="#"  class="formularioTexto" id="formulario">
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="nombre" class="form-label">*Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" class="form-control">
+          </div>
+          <div class="col-md-6">
+            <label for="domicilio" class="form-label">*Domicilio:</label>
+            <input type="text" id="domicilio" name="domicilio" class="form-control">
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="telefono" class="form-label">*Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" class="form-control">
+          </div>
+          <div class="col-md-6">
+            <label for="correo" class="form-label">*Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" class="form-control">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="tipoSolicitud" class="form-label">*Tipo de solicitud:</label>
+          <select id="tipoSolicitud" name="tipoSolicitud" class="form-select">
+            <option value="">Seleccione una opción:</option>
+            <option value="1">Compra</option>
+            <option value="2">Venta</option>
+            <option value="3">Consulta</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="comentarios" class="form-label">Comentarios:</label>
+          <textarea id="comentarios" name="comentarios" class="form-control" rows="4"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="enviar">Enviar</button>
+      </form>
+    </div>
+    </main>
+    <br/>
+    <footer>
+        <p>Acerca de nosotros</p>
+        <p>Términos y condiciones</p>
+        <p>Política de privacidad</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/contacto.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+body{
+    background: hsla(33, 100%, 53%, 1);
+
+    background: radial-gradient(circle, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+
+    background: -moz-radial-gradient(circle, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+
+    background: -webkit-radial-gradient(circle, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+
+    filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#ff930f", endColorstr="#fff95b", GradientType=1 );
+    font-family: 'IM Fell English', serif;
+}
+h1{
+    color: maroon;
+    font-size: 2.5rem;
+    text-align: center;
+    font-family: 'IM Fell English', serif;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(99, 13, 13, 0.5);
+    border: 10px outset maroon;
+    display:block;
+    margin-top: 15px;
+    
+}
+p{
+    font-size: 1rem;   
+    line-height: 1.6;
+    font-family: 'IM Fell English', serif;
+    color: maroon;
+}
+#rembrandt{
+    border: 10px outset;
+    border-color: maroon;
+    border-radius: 5px;
+    box-shadow: 10 10 10px rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    width: 23vw;
+    margin:auto;
+    margin-bottom: 15px;
+}
+#rembrandt img {
+    max-width: 100%; 
+    height: auto;
+    display: block;
+}
+.titulos{
+    color: rgb(83, 5, 5);
+    font-size: 2rem;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'IM Fell English', serif;
+    margin: auto;
+}
+nav{
+    border: 5px solid rgb(122, 19, 19);
+}
+.nav-link.active {
+    font-weight: bold;
+    color: white !important;
+    background-color: maroon;
+    border-radius: 5px;
+}
+footer p{
+    background: hsla(33, 100%, 53%, 1);
+    background: radial-gradient(circle, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+    background: -moz-radial-gradient(circle, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+    background: -webkit-radial-gradient(circle, hsla(33, 100%, 53%, 1) 0%, hsla(58, 100%, 68%, 1) 100%);
+    filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#ff930f", endColorstr="#fff95b", GradientType=1 );
+    font-family: 'IM Fell English', serif;
+    text-align: center;
+    font-size: 1.5rem;
+    color: maroon;
+}
+nav{
+    position: sticky !important;
+    top: 0;
+    z-index: 1020;
+    border: 5px solid rgb(122, 19, 19);
+}
